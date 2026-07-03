@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Chatbot</title>
+</head>
+<body>
+  <h1>🤖 AI Chatbot</h1>
+
+  <div id="chat"></div>
+
+  <input id="message" type="text" placeholder="Kirjoita viesti">
+  <button onclick="sendMessage()">Lähetä</button>
+
+  <script>
+    function sendMessage() {
+      const message = document.getElementById("message").value;
+      const chat = document.getElementById("chat");
+
+      if (message.trim() === "") return;
+
+      chat.innerHTML += "<p><b>Sinä:</b> " + message + "</p>";
+      chat.innerHTML += "<p><b>AI:</b> Hei! Olen ensimmäinen chatbotisi.</p>";
+
+      document.getElementById("message").value = "";
+    }
+  </script>
+</body>
+</html>
